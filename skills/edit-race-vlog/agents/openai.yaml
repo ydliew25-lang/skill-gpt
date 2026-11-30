@@ -1,0 +1,4 @@
+interface:
+  display_name: "沉浸式跑步 Vlog 剪辑"
+  short_description: "把跑步素材或已有成片剪成保留本人原声、沿途地标和冲线节奏的赛事 Vlog"
+  default_prompt: "请用 $edit-race-vlog 把我的赛事素材剪成一支沉浸式跑步 Vlog，保留现场原声和完整的赛后感想。"

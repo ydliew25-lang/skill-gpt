@@ -1,0 +1,9 @@
+frame,key,label,evidence
+0,warmup,赛前热身,editorial
+150,start,正式开跑,physical
+550,km1,约 1 km,inferred
+1200,halfway,半程折返点,physical
+1950,km2,2 km,physical
+2625,sprint,最后的冲刺,editorial
+2850,finish,3 km · 冲线！,physical
+3090,post,赛后感想,spoken
