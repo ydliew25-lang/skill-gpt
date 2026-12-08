@@ -1,0 +1,4 @@
+interface:
+  display_name: "高中语文专题讲义备课"
+  short_description: "从选材、讲练编排到人工校对，按同一份教师定稿派生学生讲义"
+  default_prompt: "请用 $prepare-chinese-handouts 按我给的母版和选编资料备课，整理教师解析版和学生版。"

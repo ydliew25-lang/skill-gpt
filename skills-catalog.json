@@ -143,6 +143,17 @@
       "profile_summary": "把跑步 Vlog 剪辑做成可复用工作流，通过帧级节点表同步画面、重音与章节",
       "website_summary": "以清华冬季迷你马拉松为例，用同一张节点表对齐赛程进度、公里花字和冲线重音，保留跑者原声。",
       "published": true
+    },
+    {
+      "id": "prepare-chinese-handouts",
+      "name": "高中语文专题讲义备课",
+      "path": "skills/prepare-chinese-handouts/SKILL.md",
+      "summary": "从现有讲义选编材料，安排课前诊断、课堂讲练和课后迁移，制作师生两版",
+      "inputs": "原始讲义、Word 母版、学生情况和教学目标、课前课中课后用时，可附人工校对稿",
+      "outputs": "教师解析版、由教师定稿派生的学生版，可按需整理校对差异与待核对清单",
+      "profile_summary": "把三轮人工校对提炼为备课清单，从教师定稿生成保留讲解与例题的学生版",
+      "website_summary": "按课前诊断、课中讲练、课后迁移选编语文材料，把人工校对经验用于师生两版 Word 讲义。",
+      "published": true
     }
   ]
 }
